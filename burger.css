@@ -1,0 +1,43 @@
+/* Estilo base */
+body {
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+/* TAREA 1: hover */
+.titulo {
+    transition: all 0.3s ease;
+}
+
+.titulo:hover {
+    color: red;
+    font-size: 2.5em;
+    cursor: pointer;
+}
+
+/* TAREA 2: active */
+.titulo:active {
+    color: orange;
+    transform: scale(0.95);
+}
+
+/* TAREA 3: imagen */
+.burger-img {
+    max-width: 300px;
+    border-radius: 15px;
+    display: block;
+    margin: 20px auto;
+}
+
+/* TAREA 4: checkbox + checked */
+#toggle:checked + .arroz + .hamburguesa {
+    color: green;
+}
+
+/* opcional para ARROZ */
+.arroz {
+    display: block;
+    margin: 15px;
+    cursor: pointer;
+    font-weight: bold;
+}
